@@ -1,5 +1,6 @@
-import java.util.HashMap;
-import java.util.Map;
+package usecase;
+
+import service.RoomInventory;
 
 // Main class
 public class UseCase3InventorySetup {

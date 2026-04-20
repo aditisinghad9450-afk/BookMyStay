@@ -1,5 +1,7 @@
+package model;
+
 /**
- * DoubleRoom class representing a double room type
+ * model.DoubleRoom class representing a double room type
  *
  * @author Aditi
  * @version 2.0
@@ -12,6 +14,6 @@ public class DoubleRoom extends Room {
     }
 
     public String getRoomType() {
-        return "Double Room";
+        return "Double model.Room";
     }
 }

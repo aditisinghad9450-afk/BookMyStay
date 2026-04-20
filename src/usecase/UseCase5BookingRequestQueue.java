@@ -1,4 +1,6 @@
-import java.util.*;
+package usecase;
+
+import util.BookingRequestQueue;
 
 // Main class
 public class UseCase5BookingRequestQueue {

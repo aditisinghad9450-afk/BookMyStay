@@ -1,3 +1,5 @@
+package usecase;
+
 /**
  * UseCase1HotelBookingApp
  *

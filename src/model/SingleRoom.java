@@ -1,5 +1,7 @@
+package model;
+
 /**
- * SingleRoom class representing a single room type
+ * model.SingleRoom class representing a single room type
  *
  * @author Aditi
  * @version 2.0
@@ -12,6 +14,6 @@ public class SingleRoom extends Room {
     }
 
     public String getRoomType() {
-        return "Single Room";
+        return "Single model.Room";
     }
 }

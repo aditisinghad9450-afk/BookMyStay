@@ -1,4 +1,6 @@
-import java.util.*;
+package usecase;
+
+import service.RoomInventory;
 
 class InvalidBookingException extends Exception {
     public InvalidBookingException(String message) {
@@ -13,7 +15,7 @@ class InvalidBookingValidator {
 
         // Check null or empty
         if (roomType == null || roomType.trim().isEmpty()) {
-            throw new InvalidBookingException("Room type cannot be empty.");
+            throw new InvalidBookingException("model.Room type cannot be empty.");
         }
 
         // Check valid room type

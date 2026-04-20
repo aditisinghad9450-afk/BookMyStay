@@ -1,3 +1,7 @@
+package usecase;
+
+import service.RoomInventory;
+
 import java.util.*;
 class SearchService {
 
@@ -12,7 +16,7 @@ class SearchService {
 
 
             if (available > 0) {
-                System.out.println("Room Type: " + type);
+                System.out.println("model.Room Type: " + type);
                 System.out.println("Price: ₹" + Room.getPrice());
                 System.out.println("Amenities: " + Room.getAmenities());
                 System.out.println("Available: " + available);

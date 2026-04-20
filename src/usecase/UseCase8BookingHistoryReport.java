@@ -1,3 +1,5 @@
+package usecase;
+
 import java.util.*;
 
 // Booking History (stores confirmed reservations)
@@ -19,6 +21,8 @@ class BookingHistory {
     public List<Reservation> getAllBookings() {
         return history;
     }
+
+
 
     // Display all bookings
     public void displayHistory() {

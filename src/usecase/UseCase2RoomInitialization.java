@@ -1,5 +1,7 @@
+package usecase;
+
 /**
- * UseCase2RoomInitialization
+ * usecase.UseCase2RoomInitialization
  *
  * Demonstrates initialization of room types and static availability.
  *
@@ -13,7 +15,7 @@ public class UseCase2RoomInitialization {
 
         System.out.println("======================================");
         System.out.println(" Hotel Booking System - Version 2.1");
-        System.out.println(" Room Availability");
+        System.out.println(" model.Room Availability");
         System.out.println("======================================");
 
         // Create room objects

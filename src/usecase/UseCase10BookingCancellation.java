@@ -1,3 +1,7 @@
+package usecase;
+
+import service.RoomInventory;
+
 import java.util.*;
 
 // Cancellation Service
@@ -21,7 +25,7 @@ class CancellationService {
     // Cancel booking
     public void cancelBooking(String roomType, String roomId) {
 
-        System.out.println("\nCancelling Room ID: " + roomId);
+        System.out.println("\nCancelling model.Room ID: " + roomId);
 
         // Step 1: Validate existence
         if (!allocationMap.containsKey(roomType) ||
@@ -41,7 +45,7 @@ class CancellationService {
         inventory.updateAvailability(roomType, +1);
 
         // Step 5: Confirm cancellation
-        System.out.println("Cancellation successful for Room ID: " + roomId);
+        System.out.println("Cancellation successful for model.Room ID: " + roomId);
     }
 
     // Show rollback stack

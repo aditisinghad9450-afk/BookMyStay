@@ -1,3 +1,8 @@
+package usecase;
+
+import service.RoomInventory;
+import util.BookingRequestQueue;
+
 import java.util.*;
 // Booking Service (CORE LOGIC)
 class BookingService {
@@ -56,8 +61,8 @@ class BookingService {
             // Step 6: Confirm booking
             System.out.println("Booking Confirmed!");
             System.out.println("Guest: " + guest);
-            System.out.println("Room Type: " + type);
-            System.out.println("Room ID: " + roomId);
+            System.out.println("model.Room Type: " + type);
+            System.out.println("model.Room ID: " + roomId);
         }
     }
 
@@ -68,7 +73,7 @@ class BookingService {
 
     // Display allocations
     public void displayAllocations() {
-        System.out.println("\nFinal Room Allocations:");
+        System.out.println("\nFinal model.Room Allocations:");
 
         for (String type : allocationMap.keySet()) {
             System.out.println(type + " -> " + allocationMap.get(type));

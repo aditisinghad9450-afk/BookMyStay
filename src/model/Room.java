@@ -1,3 +1,5 @@
+package model;
+
 public class Room {
     private String type;
     private double price;

@@ -1,15 +1,9 @@
+package usecase;
+
+import service.RoomInventory;
+
 import java.io.*;
 import java.util.*;
-// Wrapper class for saving system state
-class SystemState implements Serializable {
-    RoomInventory inventory;
-    List<Reservation> bookings;
-
-    public SystemState(RoomInventory inventory, List<Reservation> bookings) {
-        this.inventory = inventory;
-        this.bookings = bookings;
-    }
-}
 
 // Persistence Service
 class PersistenceService {

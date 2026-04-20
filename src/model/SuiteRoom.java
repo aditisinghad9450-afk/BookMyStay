@@ -1,5 +1,7 @@
+package model;
+
 /**
- * SuiteRoom class representing a suite room type
+ * model.SuiteRoom class representing a suite room type
  *
  * @author Aditi
  * @version 2.0
@@ -12,6 +14,6 @@ public class SuiteRoom extends Room {
     }
 
     public String getRoomType() {
-        return "Suite Room";
+        return "Suite model.Room";
     }
 }

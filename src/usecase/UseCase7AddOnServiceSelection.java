@@ -1,3 +1,5 @@
+package usecase;
+
 import java.util.*;
 
 // Add-On Service (represents optional features)
@@ -35,12 +37,12 @@ class AddOnServiceManager {
         serviceMap.get(reservationId).add(service);
 
         System.out.println("Added service: " + service.getName()
-                + " to Reservation: " + reservationId);
+                + " to model.Reservation: " + reservationId);
     }
 
     // Display services for a reservation
     public void displayServices(String reservationId) {
-        System.out.println("\nServices for Reservation: " + reservationId);
+        System.out.println("\nServices for model.Reservation: " + reservationId);
 
         List<AddOnService> services = serviceMap.get(reservationId);
 

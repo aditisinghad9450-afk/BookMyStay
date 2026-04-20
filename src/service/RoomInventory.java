@@ -1,3 +1,5 @@
+package service;
+
 import java.io.Serializable;
 import java.util.HashMap;
 import java.util.Map;
@@ -17,7 +19,7 @@ public class RoomInventory implements Serializable {
     public boolean bookRoom(String roomType) {
 
         if (!inventory.containsKey(roomType)) {
-            System.out.println("Room type does not exist!");
+            System.out.println("model.Room type does not exist!");
             return false;
         }
 
@@ -49,7 +51,7 @@ public class RoomInventory implements Serializable {
     }
 
     public void displayInventory() {
-        System.out.println("\nCurrent Room Inventory:");
+        System.out.println("\nCurrent model.Room Inventory:");
         for (Map.Entry<String, Integer> entry : inventory.entrySet()) {
             System.out.println(entry.getKey() + " : " + entry.getValue());
         }

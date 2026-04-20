@@ -1,4 +1,6 @@
-import java.util.*;
+package usecase;
+
+import service.RoomInventory;
 
 // Thread-safe Booking Service
 class ConcurrentBookingService {
